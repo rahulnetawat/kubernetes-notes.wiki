@@ -1,0 +1,1 @@
+In the first [scenario](https://github.com/rahulnetawat/kubernetes-notes/blob/main/practical-scenarios/00-passing-conf-data-to-container.md), we are going to create a pod with ConfigMap and Secret and mount it to the Pod.
